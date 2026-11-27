@@ -1,17 +1,34 @@
-# Halo semua! 
+# Hi, I'm Winda Heri Santoso 👋
 
-Perkenalkan nama saya **Winda Heri Santoso**.<br>
+Fullstack Web Developer focused on building structured web applications, backend systems, and operational dashboards.
 
-Saya seorang **Fullstack Web Developer**<br>
+- 💻 **Core Stack:** PHP (Yii2), MySQL, Oracle SQL, HTML5, CSS3, JavaScript, jQuery, Bootstrap, Tailwind CSS, C3.js / Chart.js
+- 🛠️ **Workflow:** Git, REST APIs, Database Migrations & Query Tuning, Linux / cPanel Deployment
+- 🌐 **Portfolio:** [https://herisant.github.io](https://herisant.github.io) *(update if using another URL)*
 
-Saya juga memiliki sertifikat [Belajar Dasar Pemrograman Javascript](https://www.dicoding.com/certificates/N9ZOM57YDPG5)  sejak 2024 dan [Belajar Dasar Structured Query Language](https://www.dicoding.com/certificates/72ZD8Y309ZYW) sejak 2023 .<br>
+---
 
-Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Linkedin](https://id.linkedin.com/in/winda-heri-santoso-a93309113)ku ya.
+## 🔧 Tech Stack
 
-### Github Statistic
-<p align="left">
-<a href="https://github.com/herisant">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=herisant&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=herisant&layout=compact&theme=algolia"/>
-</a>
-</p>
+| Category | Technologies |
+| :--- | :--- |
+| **Backend & Framework** | PHP, Yii2 (Basic & Advanced), REST APIs |
+| **Database** | MySQL, Oracle SQL, Query Optimization, Migrations |
+| **Frontend & Charts** | HTML5, CSS3, JavaScript, jQuery, Bootstrap, Tailwind CSS, C3.js, Chart.js |
+| **Dev & Hosting** | Git, Composer, cPanel, Web Deployment |
+
+---
+
+## 📌 What I Build
+
+- **Web Applications & Management Systems:** Clean CRUD/business workflows, relational modeling, and maintainable backend architecture.
+- **Data & Monitoring Dashboards:** Interactive charts and structured views for operational tracking.
+- **Lightweight Web Interfaces:** Fast, responsive landing pages and frontend components.
+
+---
+
+## 📫 Connect
+
+- GitHub: [@herisant](https://github.com/herisant)
+- Portfolio / Website: https://herisant.github.io or https://windaheris.com/
+- LinkedIn / Email: https://www.linkedin.com/in/winda-heri-santoso-a93309113/ or windaheris@gmail.com
