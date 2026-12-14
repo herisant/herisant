@@ -4,7 +4,7 @@ Fullstack Web Developer focused on building structured web applications, backend
 
 - 💻 **Core Stack:** PHP (Yii2), MySQL, Oracle SQL, HTML5, CSS3, JavaScript, jQuery, Bootstrap, Tailwind CSS, C3.js / Chart.js
 - 🛠️ **Workflow:** Git, REST APIs, Database Migrations & Query Tuning, Linux / cPanel Deployment
-- 🌐 **Portfolio:** [https://herisant.github.io](https://herisant.github.io) *(update if using another URL)*
+- 🌐 **Portfolio:** [https://herisant.github.io](https://herisant.github.io)
 
 ---
 
